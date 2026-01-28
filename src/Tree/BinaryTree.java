@@ -35,7 +35,7 @@ public void inorder(){
 public void inorderRec(Node root){
     if(root!=null){
         inorderRec(root.left);
-        System.out.println(root.data+" ");
+        System.out.println(root.data+"this is the data ");
         inorderRec(root.right);
     }
 }
